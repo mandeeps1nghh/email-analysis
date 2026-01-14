@@ -1,0 +1,51 @@
+email_id,date,year,quarter,domain,subject,sentiment,keyword_hits
+0,2025-12-12T14:19:44,2025,Q4,abcinc.com,Reorder of Vinyl Banners,positive,ease|excel|excellent|lead|like|plea|pleas
+1,2025-12-01T14:19:44,2025,Q4,xyzcorp.net,Complaint about Print Quality,negative,appreciate|vibrant|concern|disappoint|disappointment|matte|pan|rant|sap
+2,2025-12-29T14:19:44,2025,Q4,abcinc.com,Inquiry about Custom Signs,negative,appreciate|ease|guidance|hell|mad|plea|pleas
+3,2026-01-06T14:19:44,2026,Q1,xyzcorp.net,Payment Confirmation,negative,ease|ail|mad|plea|pleas
+4,2025-12-27T14:19:44,2025,Q4,abcinc.com,Feedback about Delivery Time,positive,appreciate|fast|faster|impress|impressed|hell
+5,2026-01-03T14:19:44,2026,Q1,xyzcorp.net,Cancellation of Order,negative,ease|led|plea|pleas|sin
+6,2025-12-26T14:19:44,2025,Q4,abcinc.com,Request for Sample Products,positive,ample|appreciate|best|best-selling|ease|like|unity|hell|plea|pleas
+7,2025-12-19T14:19:44,2025,Q4,xyzcorp.net,Complaint about Customer Service,negative,appreciate|helpful|concern|disappoint|disappointment|matte|pan|resent|sap|vice
+8,2026-01-08T14:19:44,2026,Q1,abcinc.com,Inquiry about Discounts,negative,available|ease|like|ail|ire|plea|pleas
+9,2025-12-09T14:19:44,2025,Q4,xyzcorp.net,Testimonial about Service,positive,commend|gain|helpful|recommend|work|hell|pan|vice
+10,2025-12-29T14:19:44,2025,Q4,abcinc.com,Reorder of Vinyl Stickers,neutral,ease|excel|excellent|lead|satisfied|pan|plea|pleas|sly|vice
+11,2025-12-04T14:19:44,2025,Q4,xyzcorp.net,Complaint about Recent Order,neutral,accurate|fun|like|refund|concern|disappoint|disappointment|sap
+12,2025-12-09T14:19:44,2025,Q4,abcinc.com,Inquiry about Custom Signs,negative,ample|ease|work|aching|hell|ire|plea|pleas|vent|vice
+13,2025-12-22T14:19:44,2025,Q4,xyzcorp.net,Feedback on Recent Experience,positive,exceed|exceeded|excel|excellent|friendly|gain|helpful|pan|sin|vice
+14,2025-11-29T14:19:44,2025,Q4,pqrllc.com,Request for Sample Pack,negative,ample|ease|like|cons|hell|mar|plea|pleas|sin|vice
+15,2025-12-20T14:19:44,2025,Q4,abcinc.com,Cancellation of Order,negative,ease|fortunate|fortunately|plea|pleas|unforeseen|unfortunate|unfortunately
+16,2025-12-01T14:19:44,2025,Q4,xyzcorp.net,Inquiry about Discounts,negative,available|like|aching|ail|hell|ire
+17,2025-12-09T14:19:44,2025,Q4,pqrllc.com,Compliment on Recent Order,positive,compliment|excel|excellent|satisfied|vice
+18,2025-12-15T14:19:44,2025,Q4,abcinc.com,Request for Artwork Guidelines,positive,best|correct|correctly|won|wonder|work|hell
+19,2026-01-05T14:19:44,2026,Q1,xyzcorp.net,Follow-up on Quote,neutral,ease|lead|win|pan|plea|pleas
+20,2026-01-06T14:19:44,2026,Q1,smithinc.com,Reorder of Flex Printing Materials,positive,ease|eased|like|pleased|plea|pleas
+21,2025-12-14T14:19:44,2025,Q4,johndoeenterprises.com,Complaint about Recent Order,negative,appreciate|suitable|concern|disappoint|disappointment|matte|pan|sap
+22,2026-01-11T14:19:44,2026,Q1,flexibleprintingco.com,Request for Product Information,negative,appreciate|ease|hell|plea|pleas
+23,2025-12-28T14:19:44,2025,Q4,smithinc.com,Inquiry about Custom Flex Printing,negative,ease|like|ire|pan|plea|pleas|vice
+24,2025-12-26T14:19:44,2025,Q4,johndoeenterprises.com,Technical Issue with Flex Printing Machine,negative,ease|err|error|hell|issue|issues|mess|pan|plea|pleas|problem|sag|sue|sues|trouble|troubles
+25,2025-12-18T14:19:44,2025,Q4,flexibleprintingco.com,Order Confirmation and Payment,negative,ease|satisfied|ail|numb|plea|pleas
+26,2026-01-07T14:19:44,2026,Q1,smithinc.com,Flex Printing Material Samples,positive,ample|appreciate|ease|like|hell|plea|pleas
+27,2026-01-02T14:19:44,2026,Q1,johndoeenterprises.com,Cancellation of Order,negative,ease|concern|numb|plea|pleas|unforeseen
+28,2026-01-10T14:19:44,2026,Q1,flexibleprintingco.com,Flex Printing Machine Maintenance,negative,ease|hell|pan|plea|pleas|vice
+29,2026-01-05T14:19:44,2026,Q1,johndoeenterprises.com,Partnership Opportunity,negative,benefit|ease|like|unity|work|belie|cuss|lie|pan|plea|pleas
+30,2025-12-18T14:19:44,2025,Q4,smithinc.com,Order Confirmation for Flex Printing Services,negative,ease|eased|pleased|cuss|cussed|plea|pleas
+31,2026-01-13T14:19:44,2026,Q1,millerco.com,Revised Artwork for Upcoming Campaign,negative,appreciate|ease|work|ache|ached|ail|hang|hell|plea|pleas
+32,2025-12-09T14:19:44,2025,Q4,jonescorp.com,Defective Flex Printed Materials,negative,fortunate|fortunately|fun|refund|concern|defect|defective|unfortunate|unfortunately
+33,2026-01-01T14:19:44,2026,Q1,smithinc.com,New Order for Flex Printed Decals,neutral,ease|like|plea|pleas
+34,2025-12-21T14:19:44,2025,Q4,williamsllc.com,Payment Inquiry for Flex Printing Services,negative,ease|outstanding|ail|din|ding|hell|plea|pleas|sin|vice
+35,2025-12-04T14:19:44,2025,Q4,millerco.com,Flex Printing Services for Trade Show,neutral,ample|ease|work|plea|pleas|vice
+36,2025-12-15T14:19:44,2025,Q4,jonescorp.com,Late Delivery of Flex Printed Materials,negative,convenience|significant|concern|delay|inconvenience|sin
+37,2025-12-10T14:19:44,2025,Q4,williamsllc.com,Cancellation of Flex Printing Order,neutral,ease|fun|refund|plea|pleas|unforeseen
+38,2026-01-07T14:19:44,2026,Q1,smithinc.com,Request for Flex Printing Sample,negative,ample|ease|like|work|cons|hell|pan|plea|pleas|vice
+39,2025-12-11T14:19:44,2025,Q4,millerco.com,Payment Confirmation for Flex Printing Services,negative,ease|led|ail|mad|plea|pleas|vice
+40,2025-12-11T14:19:44,2025,Q4,smithinc.com,Reorder of Vinyl Banners,positive,ease|eased|lead|like|pleased|plea|pleas
+41,2025-12-17T14:19:44,2025,Q4,millerllc.com,Complaint about Delayed Shipment,negative,concern|delay|delayed|disappoint|disappointment|matte|sap
+42,2026-01-07T14:19:44,2026,Q1,jacksoncorp.com,Inquiry about Custom Flex Prints,negative,ease|hell|plea|pleas|vice
+43,2025-12-23T14:19:44,2025,Q4,harrisagency.com,File Upload for Upcoming Order,negative,ease|plea|pleas
+44,2025-12-04T14:19:44,2025,Q4,brownenterprises.com,Payment Confirmation,negative,ail|mad
+45,2026-01-01T14:19:44,2026,Q1,smithinc.com,Cancellation of Order,negative,appreciate|convenience|prompt|inconvenience|matte|regret|unforeseen
+46,2025-12-21T14:19:44,2025,Q4,millerllc.com,Feedback on Recent Order,positive,appreciate|great|satisfied|timely|concern|vice
+47,2025-12-03T14:19:44,2025,Q4,jacksoncorp.com,Request for Sample Flex Prints,negative,ample|convenience|ease|like|hell|lie|lies|pan|plea|pleas
+48,2025-11-30T14:19:44,2025,Q4,harrisagency.com,Revision to Design Files,negative,appreciate|lie|lier
+49,2025-12-12T14:19:44,2025,Q4,brownenterprises.com,Invoice Discrepancy,negative,ease|pan|plea|pleas
