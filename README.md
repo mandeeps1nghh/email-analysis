@@ -87,7 +87,6 @@ Email Analysis - Copy/
 ├── server.py              # Flask API server
 ├── analyzer.py            # Email analysis logic
 ├── keywords.py            # Keyword dataset downloader
-├── samples.py             # AI email generator
 ├── requirements.txt       # Python dependencies
 ├── index.html            # Web interface
 ├── style.css             # Modern dark theme styling
